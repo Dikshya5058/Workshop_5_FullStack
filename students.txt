@@ -1,0 +1,11 @@
+[
+    {
+        "name": "Dikshya",
+        "email": "dikshyachaulagain07@gmail.com",
+        "skills": [
+            "html",
+            "php",
+            "css"
+        ]
+    }
+]
